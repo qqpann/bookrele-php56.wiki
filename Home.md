@@ -1,1 +1,4 @@
-Welcome to the bookrele-php56 wiki!
+## 参考資料
+### Smartyによるテンプレート
+
+http://sekaie.hatenablog.com/entry/2015/12/08/203810
