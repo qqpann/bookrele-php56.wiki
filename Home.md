@@ -3,6 +3,7 @@
 ### PHP
 GETで引数をやり取りする
 http://ft-lab.ne.jp/cgi-bin/wiki.cgi?page=URL%B0%FA%BF%F4%A4%AB%A4%E9%A4%CE%A5%C7%A1%BC%A5%BF%A4%F2%C5%CF%A4%B9_PHP
+
 foreachループ
 https://stackoverflow.com/questions/10258345/php-simple-foreach-loop-with-html
 
