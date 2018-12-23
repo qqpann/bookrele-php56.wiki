@@ -15,5 +15,6 @@ https://web-camp.io/magazine/archives/4940
 http://web-engine.hatenadiary.com/entry/20170429/1493447093
 
 ### ジョジョの奇妙な冒険
+
 掲載日，発売日
 http://www.remus.dti.ne.jp/~atsu-c/Library/history.html
