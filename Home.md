@@ -7,6 +7,8 @@ http://ft-lab.ne.jp/cgi-bin/wiki.cgi?page=URL%B0%FA%BF%F4%A4%AB%A4%E9%A4%CE%A5%C
 foreachループ
 https://stackoverflow.com/questions/10258345/php-simple-foreach-loop-with-html
 
+ログイン
+https://qiita.com/mpyw/items/bb8305ba196f5105be15#セッション認証
 
 ### Smartyによるテンプレート
 
