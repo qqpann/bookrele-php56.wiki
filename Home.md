@@ -18,3 +18,8 @@ http://web-engine.hatenadiary.com/entry/20170429/1493447093
 
 掲載日，発売日
 http://www.remus.dti.ne.jp/~atsu-c/Library/history.html
+
+```
+mysqli_num_rows
+mysqli_fetch_array
+```
